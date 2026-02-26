@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:mikia_shop_mobile/app/components/button_componants.dart';
 import 'package:mikia_shop_mobile/app/components/space.dart';
 import 'package:mikia_shop_mobile/app/components/text.compoants.dart';
+import 'package:mikia_shop_mobile/app/modules/PageProduits/view/page_produit.dart';
 import 'package:mikia_shop_mobile/utile/colors.dart';
 
 class Accueil extends StatefulWidget {
@@ -51,7 +52,9 @@ class _AccueilState extends State<Accueil> {
 
    //Image.asset("assets/images/bienvenue1.png",borderRadius: BorderRadius.circular(15), scale: 6.5),
      h(40),
-     ButtonComponants(txtButton: "Commencer vos achats", text: "", ButtonColor: mainColor)
+     InkWell(
+      onTap: () => Navigator.push(context, MaterialPageRoute(builder: (context) => PageProduit())),
+      child: ButtonComponants(txtButton: "Commencer vos achats", text: "", ButtonColor: mainColor))
 
     ],
   ),
